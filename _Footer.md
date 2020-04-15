@@ -1,1 +1,2 @@
-![](https://www.google.co.in/url?sa=i&url=https%3A%2F%2Ffortune.com%2F2018%2F08%2F26%2Fvideo-games-streaming%2F&psig=AOvVaw2Vq3PTi5SlLFJSgTFGFIzZ&ust=1581057844592000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIjRi96pvOcCFQAAAAAdAAAAABAD)
+# flowchart
+![flowchart](https://drive.google.com/file/d/1gIlf99nqbfzAgu5tiIqMUhxvr1JWFBCC/view?usp=sharing)
