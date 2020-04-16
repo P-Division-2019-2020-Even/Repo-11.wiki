@@ -11,3 +11,8 @@
 | 9. | Duck | Making the accessible and easy to use we have been using tiny rubber ducks for the better usage and increase the efficiency of the game |
 | 10. | Starting the game | The game starts as we switch on our program |
 | 11. | Difficulty | The difficulty will increase after a specific time this will increase the randomness of the ducks and here the frequency of the popping of the ducks increases | 
+| 12. | Display score | Displaying the score on the screen that we will be using, the scores will be displayed through out the game and also in the end of the game |
+| 13. | Indicating the game stages | Indicating when the game starts ,ends and also making sounds for indication of the different stages and also indicating when the game goes to the next level or next difficulty stage |
+| 14. | Casing | Trying to minimize the weight of the entire game as it must be easy to handle
+thus using light weighted materials along with l clamps for support |
+| 15. | Cost reduction | Reducing the cost as much as possible for an efficient and accessible game |
